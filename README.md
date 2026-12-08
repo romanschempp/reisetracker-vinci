@@ -1,6 +1,6 @@
 # Work & Travel Cockpit
 
-Offline-fähige PWA für das Working Holiday Visa (Subclass 417): Tracker für die 88 bzw. 179 Tage specified work
+Offline-fähige PWA für das Working Holiday Visa (Subclass 417): Tracker für die 120 bzw. 179 Tage specified work
 und eine Reisekarte mit Orten und Fotos.
 Alle Daten bleiben in IndexedDB auf deinem Handy. Nichts wird hochgeladen.
 

@@ -11,7 +11,7 @@ import { getThemePref, setThemePref, type ThemePref } from '../../lib/theme';
 import { BackupSection } from '../backup/BackupSection';
 
 const TARGETS = [
-  { value: 88, label: '88 Tage', hint: 'für das zweite Jahr' },
+  { value: 120, label: '120 Tage', hint: 'für das zweite Jahr' },
   { value: 179, label: '179 Tage', hint: 'für das dritte Jahr' },
 ];
 

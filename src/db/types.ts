@@ -81,4 +81,4 @@ export interface Settings {
   lastBackupAt?: string;
 }
 
-export const DEFAULT_SETTINGS: Settings = { key: 'settings', targetDays: 88 };
+export const DEFAULT_SETTINGS: Settings = { key: 'settings', targetDays: 120 };
